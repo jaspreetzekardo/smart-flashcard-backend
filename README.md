@@ -190,22 +190,3 @@ You can implement subject detection in two ways:
 The default implementation uses rule-based detection for simplicity.
 
 ---
-
-## Testing
-
-Run tests with:
-
-```bash
-pytest
-```
-
----
-
-## Future Enhancements
-
-- Implement ML-driven subject classification
-- Add spaced repetition scheduling
-- Support multiple-choice flashcards
-- Integrate authentication and JWT-based security
-
----
